@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <project path="hardware/qcom/fastrpc" name="infiniti-labs/android_hardware_qcom_fastrpc" revision="seventeen" remote="github" />
+  <project path="hardware/qcom/fastrpc" name="infiniti-labs/android_hardware_qcom_fastrpc" revision="seventeen-qpr2" remote="github" />
 </manifest>
