@@ -7,6 +7,7 @@
   <project name="infiniti-labs/android_hardware_oplus" path="hardware/oplus" remote="github" revision="seventeen-qpr2" />
   <remove-project name="platform/packages/apps/Launcher3" />
   <project name="infiniti-labs/android_packages_apps_Launcher3" path="packages/apps/Launcher3" remote="github" revision="seventeen-qpr2" />
+  <project name="KakatkarAkshay/packages_apps_LibrePods" path="packages/apps/LibrePods" remote="github" revision="main" />
   <project name="infiniti-labs/android_kernel_oneplus_sm8850" path="kernel/platform/kernel-6.12/vendor/oneplus/sm8850" remote="github" revision="seventeen-qpr2" />
   <project name="infiniti-labs/android_kernel_oneplus_sm8850-devicetrees" path="kernel/platform/kernel-6.12/vendor/oneplus/sm8850-devicetrees" remote="github" revision="seventeen-qpr2" />
   <project name="infiniti-labs/android_kernel_oneplus_sm8850-modules" path="kernel/platform/kernel-6.12/vendor/oneplus/sm8850-modules" remote="github" revision="seventeen-qpr2" />
